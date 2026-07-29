@@ -5,7 +5,7 @@ A small starter project for practicing the GitHub pull request workflow.
 ## What this is
 
 This repo is intentionally minimal: a single greeting function and a test for it.
-Its an example project you can use to practice cloning, branching, committing,
+It's an example project you can use to practice cloning, branching, committing,
 and opening pull requests.
 
 ## Usage
